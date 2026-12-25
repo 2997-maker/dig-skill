@@ -31,3 +31,7 @@
 Claude Code와 Codex CLI에서 불러오기는 확인했습니다. 스킬 없이 "깊게 조사해 줘"라고 할 때보다 나은지는 비교하지 않았습니다.
 
 방향이 정해진 일을 통째로 맡길 때는 [expand](https://github.com/2997-maker/expand-skill)를 씁니다.
+
+## 라이선스
+
+[MIT](LICENSE)
