@@ -1,0 +1,5 @@
+interface:
+  display_name: "Dig"
+  short_description: "진짜 목표를 파악하고 근본 원인까지 파고들어 조사합니다"
+policy:
+  allow_implicit_invocation: false
